@@ -1,19 +1,35 @@
 modelRoles:
-  default: openrouter/deepseek/deepseek-v4.1-flash:auto
-  smol: openrouter/z-ai/glm-5.3-flash
+  default: openai-codex/gpt-6.2-sol:auto
+  smol: openrouter/z-ai/glm-5.3-flash:low
   tiny: "@smol"
-  slow: openai-codex/gpt-6-astra:high
+  slow: openai-codex/gpt-6.2-astra:xhigh
   plan: "@slow"
   task: "@default"
   web: web/parallel
-  plus: openai-codex/gpt-6.1-sol:auto
-modelTags:
-  plus:
-    name: PLUS
 cycleOrder:
   - default
   - slow
-  - plus
+modelPresets:
+  normal:
+    modelRoles:
+      default: openai-codex/gpt-6.2-sol:auto
+      smol: openrouter/z-ai/glm-5.3-flash:low
+      tiny: "@smol"
+      slow: openai-codex/gpt-6.2-astra:xhigh
+      plan: "@slow"
+      task: "@default"
+      web: web/parallel
+    defaultThinkingLevel: auto
+  paid:
+    modelRoles:
+      default: openrouter/openai/gpt-6.2-sol:auto
+      smol: openrouter/z-ai/glm-5.3-flash:low
+      tiny: "@smol"
+      slow: openrouter/anthropic/claude-opus-5.5:xhigh
+      plan: "@slow"
+      task: "@default"
+      web: web/parallel
+    defaultThinkingLevel: auto
 symbolPreset: nerd
 composer:
   shape: box
@@ -58,7 +74,7 @@ task:
   showResolvedModelBadge: true
   maxConcurrency: 4
   agentModelOverrides:
-    scout: "@smol"
+    scout: "@default"
     sonic: "@smol"
     task: "@default"
     reviewer: "@slow"
@@ -68,36 +84,16 @@ error:
 enabledProviders:
   - pi
 defaultThinkingLevel: auto
+providers:
+  autoThinkingMaxEffort: xhigh
+contextPromotion:
+  enabled: false
 retry:
   enabled: true
   modelFallback: false
+  usageAwareFallback: false
   fallbackChains:
-    web:
-      - web/perplexity
-      - google-gemini-cli/gemini-2.5-flash
-      - google-antigravity/gemini-2.5-flash
-      - google/gemini-2.5-flash
-      - anthropic/claude-haiku-4-5
-      - xai/grok-4.5
-      - web/zai
-      - web/exa
-      - web/tinyfish
-      - web/jina
-      - web/kagi
-      - web/tavily
-      - web/firecrawl
-      - web/brave
-      - web/kimi
-      - web/synthetic
-      - web/ollama
-      - web/searxng
-      - web/startpage
-      - web/duckduckgo
-      - web/ecosia
-      - web/google
-      - web/mojeek
-      - web/public
-      - web/hosted
+    web: []
 advisor:
   enabled: false
 tools:
