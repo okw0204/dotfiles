@@ -22,7 +22,7 @@ argument-hint: [ingest <path> | query <question> | lint <scope>]
 - wiki 本文は日本語を優先する。
 - 内部参照は Obsidian の `[[wikilink]]` を優先する。
 - 変更は小さく戻しやすくする。1 つの焦点化されたノート更新で十分なら、Wiki 全体の再設計をしない。
-- ファイルの同期は Obsidian 側に任せる。自然文でもコマンドでも、Wiki の更新までを担当し、同期の起動、設定変更、同期結果の確認・報告は行わない。
+- Vault で作業する前に `$OBSIDIAN_VAULT_PATH/AGENTS.md` を読む。自然文でもコマンドでも、編集前の確認から更新後の Git 操作・報告まで、同ファイルの「Vault Sync Policy」に従う。ルールを確認できない場合は Git 操作や書き込みを始めず、ユーザーに確認する。
 
 ## 書き込みの許可
 
