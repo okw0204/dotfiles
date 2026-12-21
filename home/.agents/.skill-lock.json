@@ -1,5 +1,23 @@
 {
-  "version": 3,
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "cline",
+    "codex",
+    "cursor",
+    "droid",
+    "fx",
+    "gemini-cli",
+    "github-copilot",
+    "kilo",
+    "kimi-code-cli",
+    "opencode",
+    "pi",
+    "warp",
+    "zed"
+  ],
   "skills": {
     "ask-matt": {
       "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
@@ -49,6 +67,42 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-07T06:44:50.504Z"
     },
+    "explainer": {
+      "installedAt": "2026-11-03T00:13:41.220Z",
+      "skillFolderHash": "7b99b97f2e2f60c5c3b433113ddebf601144ed4f",
+      "skillPath": "skills/explainer/SKILL.md",
+      "source": "mizchi/explainer",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mizchi/explainer.git",
+      "updatedAt": "2026-11-03T00:13:41.220Z"
+    },
+    "explainer-book": {
+      "installedAt": "2026-11-03T00:13:41.222Z",
+      "skillFolderHash": "6172aa34928cd15f66d110b2aa8b99dca12a008a",
+      "skillPath": "skills/explainer-book/SKILL.md",
+      "source": "mizchi/explainer",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mizchi/explainer.git",
+      "updatedAt": "2026-11-03T00:13:41.222Z"
+    },
+    "find-skills": {
+      "installedAt": "2026-09-18T00:03:51.820Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-09-18T00:03:51.820Z"
+    },
+    "first-reader": {
+      "installedAt": "2026-11-03T00:13:41.226Z",
+      "skillFolderHash": "35eb92a110c38c7be73164f629a3ad15298142c1",
+      "skillPath": "skills/first-reader/SKILL.md",
+      "source": "mizchi/explainer",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mizchi/explainer.git",
+      "updatedAt": "2026-11-03T00:13:41.226Z"
+    },
     "grill-me": {
       "installedAt": "2026-09-18T00:03:46.182Z",
       "pluginName": "mattpocock-skills",
@@ -58,16 +112,6 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-09-18T00:03:46.182Z"
-    },
-    "grilling": {
-      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
-      "installedAt": "2026-09-18T00:03:46.183Z",
-      "skillFolderHash": "cc8ff87b358cf0330007c7538574bc274154869a",
-      "skillPath": "skills/productivity/grilling/SKILL.md",
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-07T06:44:51.534Z"
     },
     "grill-with-docs": {
       "installedAt": "2026-09-18T00:03:46.184Z",
@@ -79,6 +123,16 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-09-18T00:03:46.184Z"
     },
+    "grilling": {
+      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "installedAt": "2026-09-18T00:03:46.183Z",
+      "skillFolderHash": "cc8ff87b358cf0330007c7538574bc274154869a",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-07T06:44:51.534Z"
+    },
     "handoff": {
       "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
       "installedAt": "2026-09-18T00:03:46.185Z",
@@ -88,6 +142,35 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-07T06:44:51.773Z"
+    },
+    "herdr": {
+      "installedAt": "2026-11-07T00:36:58.940Z",
+      "skillFolderHash": "2be0d86d481d1bb29c62e11ef37b78d27d01b478",
+      "skillPath": "skills/herdr/SKILL.md",
+      "source": "herdrdev/herdr",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/herdrdev/herdr.git",
+      "updatedAt": "2026-11-07T00:36:58.940Z"
+    },
+    "imogui": {
+      "commit": "21740091581f35d6d6e15dfa4c31b7fa84581c59",
+      "installedAt": "2026-12-13T06:03:55.755Z",
+      "skillFolderHash": "72dbb8128038e2d07c5b6a5601a64b06a8da1751",
+      "skillPath": "skills/imogui/SKILL.md",
+      "source": "MaryCache/imozuru",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/MaryCache/imozuru.git",
+      "updatedAt": "2026-12-13T06:03:55.755Z"
+    },
+    "imozuru": {
+      "commit": "21740091581f35d6d6e15dfa4c31b7fa84581c59",
+      "installedAt": "2026-12-13T06:03:55.758Z",
+      "skillFolderHash": "f618143f4a2a1344052e48a7d360ff44ac3f4550",
+      "skillPath": "skills/imozuru/SKILL.md",
+      "source": "MaryCache/imozuru",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/MaryCache/imozuru.git",
+      "updatedAt": "2026-12-13T06:03:55.758Z"
     },
     "implement": {
       "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
@@ -99,6 +182,16 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-07T06:44:52.727Z"
     },
+    "implement-spec": {
+      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "installedAt": "2026-09-18T00:03:46.198Z",
+      "skillFolderHash": "6f66ee87766755135eb224aa763bfdd1ab8d6474",
+      "skillPath": "skills/engineering/implement-spec/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-07T06:44:57.369Z"
+    },
     "improve-codebase-architecture": {
       "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
       "installedAt": "2026-09-18T00:03:46.187Z",
@@ -108,6 +201,15 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-07T06:44:53.901Z"
+    },
+    "pr": {
+      "installedAt": "2026-09-18T00:03:46.199Z",
+      "skillFolderHash": "00b896d811adffad747c7ca30078d909d60c7f93",
+      "skillPath": "skills/engineering/pr/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-28T03:42:45.567Z"
     },
     "prototype": {
       "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
@@ -130,6 +232,17 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-11-14T01:08:44.221Z"
     },
+    "retro": {
+      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "installedAt": "2026-11-30T02:07:31.190Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "b7bdff12ff1cf78179978ea0d316cff643b0cbc7",
+      "skillPath": "skills/engineering/retro/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-07T06:44:58.366Z"
+    },
     "setup-matt-pocock-skills": {
       "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
       "installedAt": "2026-09-18T00:03:46.191Z",
@@ -139,6 +252,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-07T06:44:55.287Z"
+    },
+    "skill-creator": {
+      "installedAt": "2026-09-21T08:45:52.049Z",
+      "pluginName": "example-skills",
+      "skillFolderHash": "3cf9a8db32597ba3e24b584a3d696f4e11c7d7b6",
+      "skillPath": "skills/skill-creator/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-10-08T22:36:12.567Z"
     },
     "tdd": {
       "installedAt": "2026-09-18T00:03:46.192Z",
@@ -179,6 +302,17 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-11-30T02:00:50.330Z"
     },
+    "wizard": {
+      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "installedAt": "2026-11-30T02:07:31.195Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "937925e7d23471881ab9cdd0c04cc61af9c36a4d",
+      "skillPath": "skills/engineering/wizard/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-07T06:44:59.447Z"
+    },
     "writing-for-agents": {
       "installedAt": "2026-09-18T00:03:46.196Z",
       "pluginName": "mattpocock-skills",
@@ -189,44 +323,6 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-09-18T00:03:46.196Z"
     },
-    "implement-spec": {
-      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
-      "installedAt": "2026-09-18T00:03:46.198Z",
-      "skillFolderHash": "6f66ee87766755135eb224aa763bfdd1ab8d6474",
-      "skillPath": "skills/engineering/implement-spec/SKILL.md",
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-07T06:44:57.369Z"
-    },
-    "pr": {
-      "installedAt": "2026-09-18T00:03:46.199Z",
-      "skillFolderHash": "00b896d811adffad747c7ca30078d909d60c7f93",
-      "skillPath": "skills/engineering/pr/SKILL.md",
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-10-28T03:42:45.567Z"
-    },
-    "find-skills": {
-      "installedAt": "2026-09-18T00:03:51.820Z",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "updatedAt": "2026-09-18T00:03:51.820Z"
-    },
-    "skill-creator": {
-      "installedAt": "2026-09-21T08:45:52.049Z",
-      "pluginName": "example-skills",
-      "skillFolderHash": "3cf9a8db32597ba3e24b584a3d696f4e11c7d7b6",
-      "skillPath": "skills/skill-creator/SKILL.md",
-      "source": "anthropics/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/anthropics/skills.git",
-      "updatedAt": "2026-10-08T22:36:12.567Z"
-    },
     "yomiyasu": {
       "commit": "3979c750b5e1fe9892bd47bb354f0fb51d534ff2",
       "installedAt": "2026-10-01T23:36:55.932Z",
@@ -236,61 +332,7 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/nanaism/yomiyasu.git",
       "updatedAt": "2026-11-30T02:00:51.547Z"
-    },
-    "explainer": {
-      "installedAt": "2026-11-03T00:13:41.220Z",
-      "skillFolderHash": "7b99b97f2e2f60c5c3b433113ddebf601144ed4f",
-      "skillPath": "skills/explainer/SKILL.md",
-      "source": "mizchi/explainer",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mizchi/explainer.git",
-      "updatedAt": "2026-11-03T00:13:41.220Z"
-    },
-    "explainer-book": {
-      "installedAt": "2026-11-03T00:13:41.222Z",
-      "skillFolderHash": "6172aa34928cd15f66d110b2aa8b99dca12a008a",
-      "skillPath": "skills/explainer-book/SKILL.md",
-      "source": "mizchi/explainer",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mizchi/explainer.git",
-      "updatedAt": "2026-11-03T00:13:41.222Z"
-    },
-    "first-reader": {
-      "installedAt": "2026-11-03T00:13:41.226Z",
-      "skillFolderHash": "35eb92a110c38c7be73164f629a3ad15298142c1",
-      "skillPath": "skills/first-reader/SKILL.md",
-      "source": "mizchi/explainer",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mizchi/explainer.git",
-      "updatedAt": "2026-11-03T00:13:41.226Z"
-    },
-    "herdr": {
-      "installedAt": "2026-11-07T00:36:58.940Z",
-      "skillFolderHash": "2be0d86d481d1bb29c62e11ef37b78d27d01b478",
-      "skillPath": "skills/herdr/SKILL.md",
-      "source": "herdrdev/herdr",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/herdrdev/herdr.git",
-      "updatedAt": "2026-11-07T00:36:58.940Z"
     }
   },
-  "lastSelectedAgents": [
-    "amp",
-    "cline",
-    "codex",
-    "cursor",
-    "droid",
-    "fx",
-    "gemini-cli",
-    "github-copilot",
-    "kilo",
-    "kimi-code-cli",
-    "opencode",
-    "pi",
-    "warp",
-    "zed"
-  ],
-  "dismissed": {
-    "findSkillsPrompt": true
-  }
+  "version": 3
 }

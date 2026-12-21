@@ -98,6 +98,10 @@ error:
   notify: "on"
 enabledProviders:
   - pi
+skills:
+  manualSkills:
+    - imozuru
+    - imogui
 defaultThinkingLevel: auto
 providers:
   autoThinkingMaxEffort: xhigh

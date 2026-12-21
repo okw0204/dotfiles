@@ -25,6 +25,8 @@ Arch Linux／Omarchy 専用の設定は [dotfiles-omarchy](https://github.com/ok
 | `home/.config/git/config`、`ignore` | `~/.config/git/` | 個人情報を除いた Git 設定 |
 | `home/.config/nvim/` | `~/.config/nvim/` | 共通のエディタ設定とプラグイン lock |
 | `home/.agents/skills/`、`home/.omp/agent/skills/` | 同じホーム相対パス | 共通スキルの本体と相対リンク |
+| `home/.agents/skills/imogui/`、`home/.agents/skills/imozuru/` | 同じホーム相対パス | 本体と付属ライセンス。omp では `skills.manualSkills` に登録 |
+| `home/.agents/skills/retro/`、`home/.agents/skills/wizard/` | 同じホーム相対パス | 本体。`home/.claude/skills/` に相対リンクを保存 |
 | `home/.agents/licenses/`、`home/.agents/.skill-lock.json` | 同じホーム相対パス | スキルのライセンスと導入元情報 |
 | `home/.claude/skills/`、`home/.codex/skills/`、`home/.config/opencode/skills/` | 同じホーム相対パス | 共通スキルへの相対リンク |
 
