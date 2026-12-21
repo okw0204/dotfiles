@@ -24,4 +24,6 @@ rust = "stable"
 rust-analyzer = "latest"
 yazi = "latest"
 zoxide = "latest"
-"github:can1357/oh-my-pi" = "18.17.0"
+"github:can1357/oh-my-pi" = "19.8.6"
+helix = "latest"
+yt-dlp = { version = "latest", rename_exe = "yt-dlp" }

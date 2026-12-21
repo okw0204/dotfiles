@@ -4,7 +4,7 @@ modelRoles:
   tiny: "@smol"
   slow: openai-codex/gpt-6.3-astra:xhigh
   plan: "@slow"
-  task: openai-codex/gpt-6.2-sol:auto
+  task: "openai-codex/gpt-6.2-sol:auto"
   web: web/parallel
   advisor: openai-codex/gpt-6.3-astra:auto
 cycleOrder:
@@ -53,10 +53,12 @@ statusLine:
   transparent: false
   compactThinkingLevel: true
   showHookStatus: true
+  segmentOptions:
+    model:
+      showProvider: true
 terminal:
   showProgress: false
 images:
-  autoResize: true
   blockImages: false
 colorBlindMode: false
 dev:
@@ -68,11 +70,21 @@ lsp:
   formatOnWrite: true
 personality: friendly
 secrets:
-  enabled: true
+  enabled: on
 display:
-  showTokenUsage: true
-  showTurnTime: true
   pinnedAgents: full
+  usage:
+    items:
+      - turn.time
+      - turn.tokens
+      - turn.cost
+      - request.stamp
+      - request.input
+      - request.output
+      - request.cache
+      - request.ttft
+      - request.rate
+      - request.delta
 task:
   showResolvedModelBadge: true
   maxConcurrency: 4
@@ -98,7 +110,7 @@ retry:
   fallbackChains:
     web: []
 advisor:
-  enabled: false
+  enabled: true
 tools:
   approvalMode: yolo
 bash:
@@ -189,3 +201,4 @@ bash:
       approval: deny
 update:
   auto: false
+modelPreset: normal

@@ -56,6 +56,7 @@ if status is-interactive
 
     # ツール
     abbr -a n nvim
+    abbr -a h hx
     abbr -a c omp --allow-home
     abbr -a d docker
     abbr -a y yazi
