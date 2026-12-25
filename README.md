@@ -19,7 +19,7 @@ Arch Linux／Omarchy 専用の設定は [dotfiles-omarchy](https://github.com/ok
 | `home/.omp/agent/commands/lint.md` | `~/.omp/agent/commands/lint.md` | Wiki の点検コマンド |
 | `home/.config/herdr/config.toml` | `~/.config/herdr/config.toml` | Herdr のキー操作と表示設定 |
 | `home/.agents/skills/herdr/SKILL.md` | `~/.agents/skills/herdr/SKILL.md` | 導入済み Herdr スキルの保存 |
-| `home/.config/mise/config.toml`、`mise.lock` | `~/.config/mise/` | 共通ツールと解決済みバージョン |
+| `home/.config/mise/config.toml`、`mise.lock` | `~/.config/mise/` | 共通ツール、解決済みバージョン、Plannotator の環境変数 |
 | `home/.config/lazygit/config.yml` | `~/.config/lazygit/config.yml` | 日本語表示と delta 連携 |
 | `home/.config/fish/` | `~/.config/fish/` | 共通の初期化・関数・Fisher／Tide |
 | `home/.config/git/config`、`ignore` | `~/.config/git/` | 個人情報を除いた Git 設定 |
@@ -35,6 +35,7 @@ Arch Linux／Omarchy 専用の設定は [dotfiles-omarchy](https://github.com/ok
 ### 復元時の前提
 
 - omp の `config.yml` は `approvalMode: yolo` とコマンド拒否パターンを含む。復元先で使うモデル・プロバイダーと承認方針を確認してから適用する。認証情報は別途用意する。
+- Plannotator を使う場合は mise の設定を復元し、新しいシェルで `omp plugin install @plannotator/pi-extension` を実行してから `omp` を起動する。自動通信を制限しても、外部画像やコミット作成者のアバターを取得する際は通信が発生することがある。GitLab ではアバターの取得先に作成者のメールアドレスを送る。
 - Wiki コマンドは `managing-llm-wiki`、`japanese-documentation`、`obsidian-cli`、`obsidian-markdown` の各スキルを参照する。コマンドと共通スキルを合わせて復元し、Obsidian 本体や Vault の環境設定は別途用意する。
 - Herdr の設定は `fish` と reviewr プラグインの `persiyanov.reviewr.toggle` を参照する。プラグインやエージェント連携は Herdr 側で導入し、生成されたフック・プラグイン本体・セッション状態はここには保存しない。
 - mise の共通設定は現在の開発環境を基準とする。Arch 側の Node `25.2.1` は `dotfiles-omarchy` の `mise.local.toml` と `mise.local.lock` に保持し、共通の Node `24.14.1` を上書きする。[mise の設定優先順位](https://mise.jdx.dev/configuration.html)に従うもので、Node の差を OS の制約とは扱わない。

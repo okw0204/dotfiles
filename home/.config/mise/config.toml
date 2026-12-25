@@ -27,3 +27,19 @@ zoxide = "latest"
 "github:can1357/oh-my-pi" = "19.8.6"
 helix = "latest"
 yt-dlp = { version = "latest", rename_exe = "yt-dlp" }
+
+[env]
+# Plannotator の自動通信と外部連携を制限する
+NO_ANON_PING = "1"
+PLANNOTATOR_UPDATE_CHECK = "0"
+PLANNOTATOR_SHARE = "disabled"
+PLANNOTATOR_AI = "disabled"
+PLANNOTATOR_JINA = "0"
+PLANNOTATOR_GIT_REMOTE_CHECK = "0"
+PLANNOTATOR_PACKAGE_LOOKUP = "0"
+PLANNOTATOR_REMOTE = "0"
+PLANNOTATOR_INBOX_TOOL = "0"
+
+# レビューできない場合の自動承認とフィードバックの保存を無効にする
+PLANNOTATOR_PLAN_AUTO_APPROVE = "0"
+PLANNOTATOR_FEEDBACK_HISTORY = "0"
