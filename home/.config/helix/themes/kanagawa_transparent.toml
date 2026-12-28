@@ -1,0 +1,12 @@
+# kanagawa の背景色を消し、端末の背景（透過）をそのまま使う。
+# パレットは親テーマから引き継がれる。背景色を持つキーだけを fg のみで上書きする。
+inherits = "kanagawa"
+
+"ui.background" = { fg = "fujiWhite" }
+"ui.gutter" = { fg = "sumiInk6" }
+"ui.statusline" = { fg = "oldWhite" }
+"ui.statusline.inactive" = { fg = "fujiGray" }
+"ui.popup" = { fg = "fujiWhite" }
+"ui.help" = { fg = "fujiWhite" }
+"ui.menu" = { fg = "fujiWhite" }
+"ui.menu.scroll" = { fg = "oldWhite" }

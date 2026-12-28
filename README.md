@@ -17,6 +17,7 @@ Arch Linux／Omarchy 専用の設定は [dotfiles-omarchy](https://github.com/ok
 | `home/.omp/agent/keybindings.yml` | `~/.omp/agent/keybindings.yml` | 外部エディタのキー操作 |
 | `home/.omp/agent/commands/ingest.md` | `~/.omp/agent/commands/ingest.md` | Wiki への取り込みコマンド |
 | `home/.omp/agent/commands/lint.md` | `~/.omp/agent/commands/lint.md` | Wiki の点検コマンド |
+| `home/.config/helix/` | `~/.config/helix/` | Helix の設定と透過テーマ |
 | `home/.config/herdr/config.toml` | `~/.config/herdr/config.toml` | Herdr のキー操作と表示設定 |
 | `home/.agents/skills/herdr/SKILL.md` | `~/.agents/skills/herdr/SKILL.md` | 導入済み Herdr スキルの保存 |
 | `home/.config/mise/config.toml`、`mise.lock` | `~/.config/mise/` | 共通ツール、解決済みバージョン、Plannotator の環境変数 |
