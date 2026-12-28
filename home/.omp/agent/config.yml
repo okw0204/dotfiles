@@ -1,10 +1,10 @@
 modelRoles:
-  default: openai-codex/gpt-6.3-astra:auto
+  default: openrouter/deepseek/deepseek-v4.1-flash-1214@modelrun:auto
   smol: openrouter/z-ai/glm-5.3-flash:low
   tiny: "@smol"
   slow: openai-codex/gpt-6.3-astra:xhigh
   plan: "@slow"
-  task: "openai-codex/gpt-6.2-sol:auto"
+  task: "@default"
   web: web/parallel
   advisor: openai-codex/gpt-6.3-astra:auto
 cycleOrder:
@@ -13,25 +13,37 @@ cycleOrder:
 modelPresets:
   normal:
     modelRoles:
-      default: openai-codex/gpt-6.3-astra:auto
+      default: openrouter/deepseek/deepseek-v4.1-flash-1214@modelrun:auto
       smol: openrouter/z-ai/glm-5.3-flash:low
       tiny: "@smol"
       slow: openai-codex/gpt-6.3-astra:xhigh
       plan: "@slow"
-      task: openai-codex/gpt-6.2-sol:auto
+      task: "@default"
       web: web/parallel
       advisor: openai-codex/gpt-6.3-astra:auto
     defaultThinkingLevel: auto
   paid:
     modelRoles:
-      default: openrouter/openai/gpt-6.2-sol:auto
+      default: openrouter/deepseek/deepseek-v4.1-flash-1214@modelrun:auto
       smol: openrouter/z-ai/glm-5.3-flash:low
       tiny: "@smol"
-      slow: openrouter/anthropic/claude-opus-5.5:xhigh
+      slow: openrouter/anthropic/claude-opus-5.6:xhigh
       plan: "@slow"
       task: "@default"
       web: web/parallel
-      advisor: openrouter/anthropic/claude-opus-5.5:auto
+      advisor: openrouter/anthropic/claude-opus-5.6:medium
+    defaultThinkingLevel: auto
+  codex:
+    modelRoles:
+      default: openai-codex/gpt-6.3-astra:auto
+      smol: openai-codex/gpt-6.2-sol:low
+      tiny: "@smol"
+      judge: "@smol"
+      slow: openai-codex/gpt-6.3-astra:xhigh
+      plan: "@slow"
+      task: openai-codex/gpt-6.2-sol:auto
+      web: web/parallel
+      advisor: openai-codex/gpt-6.3-astra:auto
     defaultThinkingLevel: auto
 symbolPreset: nerd
 composer:
@@ -104,7 +116,7 @@ skills:
     - imogui
 defaultThinkingLevel: auto
 providers:
-  autoThinkingMaxEffort: xhigh
+  autoThinkingMaxEffort: max
 contextPromotion:
   enabled: false
 retry:
@@ -115,6 +127,7 @@ retry:
     web: []
 advisor:
   enabled: true
+  reviewInterval: 3
 tools:
   approvalMode: yolo
 bash:
