@@ -15,6 +15,7 @@ Arch Linux／Omarchy 専用の設定は [dotfiles-omarchy](https://github.com/ok
 | `home/.omp/agent/RULES.md` | `~/.omp/agent/RULES.md` | 質問・相談と実施のルール |
 | `home/.omp/agent/config.yml` | `~/.omp/agent/config.yml` | モデル・表示・ツール承認の設定 |
 | `home/.omp/agent/keybindings.yml` | `~/.omp/agent/keybindings.yml` | 外部エディタのキー操作 |
+| `home/.omp/agent/commands/assess.md` | `~/.omp/agent/commands/assess.md` | 資料を保存せずに Wiki に取り込む価値を評価するコマンド |
 | `home/.omp/agent/commands/ingest.md` | `~/.omp/agent/commands/ingest.md` | Wiki への取り込みコマンド |
 | `home/.omp/agent/commands/lint.md` | `~/.omp/agent/commands/lint.md` | Wiki の点検コマンド |
 | `home/.config/helix/` | `~/.config/helix/` | Helix の設定と透過テーマ |
@@ -37,7 +38,7 @@ Arch Linux／Omarchy 専用の設定は [dotfiles-omarchy](https://github.com/ok
 
 - omp の `config.yml` は `approvalMode: yolo` とコマンド拒否パターンを含む。復元先で使うモデル・プロバイダーと承認方針を確認してから適用する。認証情報は別途用意する。
 - Plannotator を使う場合は mise の設定を復元し、新しいシェルで `omp plugin install @plannotator/pi-extension` を実行してから `omp` を起動する。自動通信を制限しても、外部画像やコミット作成者のアバターを取得する際は通信が発生することがある。GitLab ではアバターの取得先に作成者のメールアドレスを送る。
-- Wiki コマンドは `managing-llm-wiki`、`japanese-documentation`、`obsidian-cli`、`obsidian-markdown` の各スキルを参照する。コマンドと共通スキルを合わせて復元し、Obsidian 本体や Vault の環境設定は別途用意する。
+- Wiki コマンドは `managing-llm-wiki` を呼び出す。このスキルが必要に応じて `obsidian-markdown`、`japanese-documentation`、`obsidian-cli` を読み込む。コマンドと共通スキルを合わせて復元し、Obsidian 本体や Vault の環境設定は別途用意する。
 - Herdr の設定は `fish` と reviewr プラグインの `persiyanov.reviewr.toggle` を参照する。プラグインやエージェント連携は Herdr 側で導入し、生成されたフック・プラグイン本体・セッション状態はここには保存しない。
 - mise の共通設定は現在の開発環境を基準とする。Arch 側の Node `25.2.1` は `dotfiles-omarchy` の `mise.local.toml` と `mise.local.lock` に保持し、共通の Node `24.14.1` を上書きする。[mise の設定優先順位](https://mise.jdx.dev/configuration.html)に従うもので、Node の差を OS の制約とは扱わない。
 - スキルは参照先の本体とライセンスも合わせて復元する。相対リンクを維持するため `cp -a` を使い、リンクだけを先に復元した状態でエージェントを起動しない。

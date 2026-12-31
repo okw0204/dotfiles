@@ -1,9 +1,7 @@
 ---
-description: LLM Wiki をヘルスチェックする
+description: LLM Wiki を点検する
 ---
 
+`skill://managing-llm-wiki` を読み、「点検（lint）」を行う。
+
 今回の引数: $ARGUMENTS
-
-最初に `skill://managing-llm-wiki`、`skill://japanese-documentation`、`skill://obsidian-cli`、`skill://obsidian-markdown` を読み、その指示に従って `lint` を行う。
-
-引数から対象範囲、チェックする観点、修正依頼の有無をそれぞれ読み取る。
